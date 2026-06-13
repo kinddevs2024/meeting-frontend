@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Meeting</title>
+  <desc id="desc">Symmetrical green flower with eight leaves</desc>
+  <defs>
+    <path id="petal" d="M64 50C54 46 51 31 64 17C77 31 74 46 64 50Z"/>
+  </defs>
+  <g fill="none" stroke="#176b4e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#petal"/>
+    <use href="#petal" transform="rotate(45 64 64)"/>
+    <use href="#petal" transform="rotate(90 64 64)"/>
+    <use href="#petal" transform="rotate(135 64 64)"/>
+    <use href="#petal" transform="rotate(180 64 64)"/>
+    <use href="#petal" transform="rotate(225 64 64)"/>
+    <use href="#petal" transform="rotate(270 64 64)"/>
+    <use href="#petal" transform="rotate(315 64 64)"/>
+  </g>
+  <circle cx="64" cy="64" r="10" fill="#176b4e"/>
+  <circle cx="64" cy="64" r="4" fill="#f8faf7"/>
+</svg>
